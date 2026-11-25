@@ -19,4 +19,5 @@
   <Project Path="src/E.Project.IEnumerable/E.Project.IEnumerable.csproj" Id="614881ab-ac91-4570-b13e-58825016d434" />
   <Project Path="src/E.Project.YieldReturn/E.Project.YieldReturn.csproj" Id="4e90e9bc-0420-4164-9afa-4660647beb37" />
   <Project Path="src/E.Projects.LinqWhere/E.Projects.LinqWhere.csproj" Id="d2887bf3-661c-4e96-a7e8-e4cb99227151" />
+  <Project Path="test/test.csproj" Id="7ec93851-155f-4c21-be2f-41267d1c16e2" />
 </Solution>

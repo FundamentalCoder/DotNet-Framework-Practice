@@ -10,11 +10,11 @@ foreach (string color in stringEnumerable)
 }
 
 //explizit
-using (IEnumerator<string> colors = stringEnumerable.GetEnumerator())
-{
+IEnumerator<string> colors = stringEnumerable.GetEnumerator();
+
     while (colors.MoveNext())
     {
         string color = colors.Current;
         Console.WriteLine(color);
     }
-}
+    colors.Dispose();

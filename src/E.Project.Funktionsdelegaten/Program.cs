@@ -1,6 +1,6 @@
 ﻿using E.Project.Funktionsdelegaten;
 
-namespace E.Project.YieldReturn
+namespace E.Project.Funktionsdelegaten
 {
     class Program
     {
@@ -15,7 +15,7 @@ namespace E.Project.YieldReturn
             AddWithFunc(DoAdd);
 
             AddWithDelegate((a, b) => a + b);
-            AddWithDelegate(delegate (int a, int b)
+            AddWithDelegate(delegate(int a, int b)
                 {
                     return a + b;
                 }
@@ -25,7 +25,6 @@ namespace E.Project.YieldReturn
         {
             return a + b;
         }
-
         static void AddWithDelegate(Add addMethode)
         {
             int result1 = addMethode(5, 10);
@@ -49,11 +48,17 @@ namespace E.Project.YieldReturn
         private static void EventDemo()
         {
             MyEventClass myEventClass = new MyEventClass();
-
+            var sender = () => Console.WriteLine("Sender event wurde ausgelöst");
             myEventClass.MyEvent += OnEvent;
+            myEventClass.Sender += sender;
             myEventClass.ReiseEvent();
             myEventClass.MyEvent -= OnEvent;
+            myEventClass.Sender -= sender;
+
             Console.WriteLine();
+            myEventClass.ReiseEvent();
+            Console.WriteLine();
+
         }
 
         private static void OnEvent(object sender, EventArgs e)
