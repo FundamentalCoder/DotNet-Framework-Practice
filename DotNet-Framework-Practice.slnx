@@ -14,6 +14,7 @@
   <Project Path="src/D.Project.Aufgabe/D.Project.Aufgabe.csproj" Id="8fd9250b-cd40-4a06-8f88-02c13a2d987b" />
   <Project Path="src/D.Project.HostConfigGenerics/D.Project.HostConfigGenerics.csproj" Id="51fb445e-8ea5-4a91-bdb9-c84b0a37ae44" />
   <Project Path="src/D.Project.Warehouse.Monitoring.Extensions/D.Project.Warehouse.Monitoring.Extensions.csproj" Id="c48fec05-6e5c-4808-abcb-8f905873f239" />
+  <Project Path="src/E.Project.Funktionsdelegaten/E.Project.Funktionsdelegaten.csproj" Id="b895c3a9-886b-49ae-98c3-29dac61aaba6" />
   <Project Path="src/E.Project.IEnumerable/E.Project.IEnumerable.csproj" Id="614881ab-ac91-4570-b13e-58825016d434" />
   <Project Path="src/E.Project.YieldReturn/E.Project.YieldReturn.csproj" Id="4e90e9bc-0420-4164-9afa-4660647beb37" />
 </Solution>
