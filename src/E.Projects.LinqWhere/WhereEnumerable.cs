@@ -4,9 +4,10 @@ using System.Text;
 
 namespace E.Projects.LinqWhere
 {
-    internal class WhereEnumerable<T> : IEnumerable<T>
+
+    [System.Diagnostics.DebuggerDisplay(nameof(WhereEnumerator<T>) + "{Name}")]
+    public class WhereEnumerable<T> : IEnumerable<T>
     {
-        [System.Diagnostics.DebuggerDisplay(nameof(WhereEnumerator<T>) + "{Name}")]
         IEnumerable<T> Source;
         Func<T, bool> Predicate;
         string Name;
@@ -20,10 +21,13 @@ namespace E.Projects.LinqWhere
         {
             return new WhereEnumerator<T>(Source.GetEnumerator(), Predicate, Name);
         }
+
         System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()
         {
             return GetEnumerator();
         }
-    {
+
+        
+    
     }
 }
