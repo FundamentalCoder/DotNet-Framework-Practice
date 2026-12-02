@@ -5,6 +5,7 @@ using System.Text;
 
 namespace E.Projects.LinqWhere
 {
+    [System.Diagnostics.DebuggerDisplay(nameof(ColorEnumerator))]
     internal class ColorEnumerator : IEnumerator<ConsoleColor>
     {
         
