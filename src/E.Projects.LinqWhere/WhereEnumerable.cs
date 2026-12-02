@@ -5,7 +5,7 @@ using System.Text;
 namespace E.Projects.LinqWhere
 {
 
-    [System.Diagnostics.DebuggerDisplay(nameof(WhereEnumerator<T>) + "{Name}")]
+    [System.Diagnostics.DebuggerDisplay(nameof(WhereEnumerator<T>) + " {Name}")]
     public class WhereEnumerable<T> : IEnumerable<T>
     {
         IEnumerable<T> Source;
