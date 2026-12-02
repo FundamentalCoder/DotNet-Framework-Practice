@@ -66,10 +66,50 @@
                     Console.WriteLine(color);
                 }
             }
+            Console.WriteLine();
 
             ConsoleColor filterColor = ConsoleColor.Green;
 
-            filtered = enumerable.Where(color => color != ConsoleColor.Green, "color != ConsoleColor.Green");
+            filtered = enumerable.Where(color => color != filterColor, "color != ConsoleColor.Green");
+
+            filterColor = ConsoleColor.Blue;
+
+            using (IEnumerator<ConsoleColor> colors = filtered.GetEnumerator())
+            {
+                while (colors.MoveNext())
+                {
+                    ConsoleColor color = colors.Current;
+                    Console.WriteLine(color);
+                }
+            }
+            Console.WriteLine();
+
+            filterColor = ConsoleColor.Red;
+
+            using (IEnumerator<ConsoleColor> colors = filtered.GetEnumerator())
+            {
+                while (colors.MoveNext())
+                {
+                    ConsoleColor color = colors.Current;
+                    Console.WriteLine(color);
+                }
+            }
+            Console.WriteLine();
+            filterColor = ConsoleColor.Green;
+
+            filtered = enumerable.Where(color => color != filterColor, "color != ConsoleColor.Green").ToList();
+
+            filterColor = ConsoleColor.Blue;
+
+            using (IEnumerator<ConsoleColor> colors = filtered.GetEnumerator())
+            {
+                while (colors.MoveNext())
+                {
+                    ConsoleColor color = colors.Current;
+                    Console.WriteLine(color);
+                }
+            }
+
 
             Console.ReadLine();
 
