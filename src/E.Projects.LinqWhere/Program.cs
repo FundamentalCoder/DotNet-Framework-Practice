@@ -30,6 +30,20 @@
                 }
             }
             Console.WriteLine();
+
+            filtered = list.Where(IsDevisibleBy2, nameof(IsDevisibleBy2)).ToList();
+
+            filtered = filtered.Where(IsDevisibleBy3, nameof(IsDevisibleBy3)).ToList();
+            filtered = filtered.Where(IsDevisibleBy4, nameof(IsDevisibleBy4)).ToList();
+            using (IEnumerator<int> numbers = filtered.GetEnumerator())
+            {
+                while (numbers.MoveNext())
+                {
+                    int number = numbers.Current;
+                    Console.WriteLine(number);
+                }
+            }
+            Console.WriteLine();
         }
         static bool IsDevisibleBy2(int zahl)
         {
